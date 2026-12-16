@@ -1,19 +1,30 @@
-# Online Quiz Application
+nline Quiz Application
 
-## About Project
-This project is developed using Java.
+About Project
 
-## Features
-- Student Name Entry
-- Multiple Choice Questions
-- Answer Checking
-- Score Calculation
-- Final Result
+This is a simple Online Quiz Application developed using Java.
 
-## Technology Used
-- Java
-- Scanner
-- If-Else Statement
+Features
 
-## Developer
-Karina Dhobale
+•⁠  ⁠Student Name Entry
+•⁠  ⁠Multiple Choice Questions
+•⁠  ⁠Answer Checking
+•⁠  ⁠Score Calculation
+•⁠  ⁠Final Result Display
+
+Technologies Used
+
+•⁠  ⁠Java
+•⁠  ⁠Scanner Class
+•⁠  ⁠If-Else Statements
+
+How to Run
+
+1.⁠ ⁠Download Main.java.
+2.⁠ ⁠Open it in a Java compiler.
+3.⁠ ⁠Run the program.
+4.⁠ ⁠Enter your name and answer the questions.
+
+Developer
+
+Karina Ambadas Dhobale
