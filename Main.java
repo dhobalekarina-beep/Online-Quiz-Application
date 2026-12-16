@@ -34,7 +34,6 @@ public class Main {
 
         System.out.println("\n========== QUIZ RESULT ==========");
         System.out.println("Student Name: " + name);
-        System.out.println("Your Score: " + score + "/1");
 
         if (score == 1) {
             System.out.println("Excellent Performance!");
